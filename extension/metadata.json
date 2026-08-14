@@ -1,0 +1,8 @@
+{
+  "name": "Per-Monitor & Animated Wallpapers",
+  "description": "Renders per-monitor static and animated (video) wallpapers configured by the gnome-wallpapers app.",
+  "uuid": "permonitor-wallpapers@gnome-wallpapers",
+  "shell-version": ["50"],
+  "session-modes": ["user"],
+  "version": 9
+}

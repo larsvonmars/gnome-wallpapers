@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="io.github.gnomewallpapers" path="/io/github/gnomewallpapers/">
+    <key name="folders" type="as">
+      <default>[]</default>
+      <summary>Wallpaper folders</summary>
+      <description>Folders that are scanned for wallpaper images.</description>
+    </key>
+    <key name="interval-seconds" type="u">
+      <default>600</default>
+      <range min="1" max="86400"/>
+      <summary>Rotation interval</summary>
+      <description>Seconds between wallpaper changes.</description>
+    </key>
+    <key name="shuffle" type="b">
+      <default>true</default>
+      <summary>Shuffle order</summary>
+      <description>Whether to randomize the order of wallpapers.</description>
+    </key>
+    <key name="fit" type="s">
+      <default>'zoom'</default>
+      <choices>
+        <choice value="zoom"/>
+        <choice value="fill"/>
+        <choice value="scaled"/>
+        <choice value="center"/>
+        <choice value="stretch"/>
+      </choices>
+      <summary>Fit mode</summary>
+      <description>How wallpapers are fitted to the screen.</description>
+    </key>
+    <key name="monitor-folders" type="a{ss}">
+      <default>{}</default>
+      <summary>Per-monitor wallpaper folders</summary>
+      <description>
+        Maps a monitor connector name (e.g. "eDP-1") to a wallpaper folder
+        that is only used on that monitor. Monitors without an entry follow
+        the global folders.
+      </description>
+    </key>
+    <key name="monitor-videos" type="a{ss}">
+      <default>{}</default>
+      <summary>Per-monitor animated wallpapers</summary>
+      <description>
+        Maps a monitor connector name (e.g. "eDP-1") to a video file that is
+        played as that monitor's wallpaper. Takes precedence over the static
+        wallpaper on that monitor.
+      </description>
+    </key>
+    <key name="active-wallpapers" type="a{ss}">
+      <default>{}</default>
+      <summary>Currently applied per-monitor wallpapers</summary>
+      <description>
+        Written by the app and read by the companion GNOME Shell extension to
+        render a different wallpaper on each monitor.
+      </description>
+    </key>
+  </schema>
+</schemalist>
